@@ -1,17 +1,18 @@
 {
-	"geode": "{{ geode }}",
+	"geode": "v5.0.0",
 	"gd": {
 		"win": "2.2091",
 		"android": "2.2091",
 		"mac": "2.2091",
 		"ios": "2.2091"
 	},
-	"id": "{{ id }}",
-	"name": "{{ name }}",
-	"version": "{{ version }}",
-	"developer": "{{ developer }}",
-	"description": "{{ description }}",
+	"id": "w1chh.editor-hitbox-trail",
+	"name": "Editor Hitbox Trail",
+	"version": "v1.0.0",
+	"developer": "W1chh",
+	"description": "Draws a hitbox trail preview in the editor.",
 	"dependencies": {
 		"geode.node-ids": ">=v1.23.3"
 	}
 }
+
