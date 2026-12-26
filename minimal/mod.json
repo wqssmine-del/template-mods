@@ -10,9 +10,41 @@
 	"name": "Editor Hitbox Trail",
 	"version": "v1.0.0",
 	"developer": "W1chh",
-	"description": "Draws a hitbox trail preview in the editor.",
+	"description": "Draws a hitbox trail preview in the editor with toggle, clearing, and state colors.",
 	"dependencies": {
 		"geode.node-ids": ">=v1.23.3"
+	},
+	"settings": {
+		"color-default": {
+			"name": "Цвет по умолчанию",
+			"type": "color",
+			"default": "#FF0000"
+		},
+		"color-flight": {
+			"name": "Цвет при полёте",
+			"type": "color",
+			"default": "#FFBE00"
+		},
+		"color-teleport": {
+			"name": "Цвет при телепорте",
+			"type": "color",
+			"default": "#00C8FF"
+		},
+		"color-spawn": {
+			"name": "Цвет при спавне",
+			"type": "color",
+			"default": "#00FF8C"
+		},
+		"fade-seconds": {
+			"name": "Время затухания (сек)",
+			"type": "float",
+			"default": 0.6
+		},
+		"max-points": {
+			"name": "Макс. точек следа",
+			"type": "int",
+			"default": 180
+		}
 	}
 }
 
